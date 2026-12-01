@@ -8,7 +8,7 @@ AI & ML student. Security research on L1 consensus clients and multimedia attack
 
 ### Selected disclosures
 
-Every entry is publicly verifiable: each links to a merged fix or a published advisory. Dates are the fix-merge or publication month.
+Every entry is publicly verifiable: each links to a merged fix or a published advisory. Dates mark when the issue was reported, fixed, or published, matching the linked record.
 
 | Date | Project | Severity | Vulnerability | Reference |
 |------|---------|----------|---------------|-----------|
@@ -31,9 +31,9 @@ Every entry is publicly verifiable: each links to a merged fix or a published ad
 | 2026-09 | klever-go | **High** | `MBufferSetByteSlice` int32 overflow bypasses bounds check: VM panic burns all caller gas | [GHSA-wjrx-39g9-j97q](https://github.com/klever-io/klever-go/security/advisories/GHSA-wjrx-39g9-j97q) |
 | 2026-09 | klever-go | Moderate | Nil current-block-header dereference in `GetAvailableClaim` crashes node via API | [GHSA-g797-9c85-644m](https://github.com/klever-io/klever-go/security/advisories/GHSA-g797-9c85-644m) |
 | 2026-09 | klever-go | **High** | Missing read deadline in `directStreamHandler` pins one goroutine per peer stream: DoS | [GHSA-v8j2-98j2-rqv2](https://github.com/klever-io/klever-go/security/advisories/GHSA-v8j2-98j2-rqv2) |
-| 2026-02 | FFmpeg | **High** | Heap overflow in `vf_find_rect.c` via `compare()`: out-of-bounds read | [PR #21457](https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/21457) |
-| 2026-02 | FFmpeg | **High** | Heap overflow in `vf_find_rect.c` via `downscale()`: off-by-one heap buffer over-read | [PR #21409](https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/21409) |
-| 2026-02 | FFmpeg | Low | Integer overflow in `scale_eval.c:144` via `ff_scale_adjust_dimensions()`: division by 0 | [PR #21402](https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/21402) |
+| 2025-12 | FFmpeg | **High** | Heap overflow in `vf_find_rect.c` via `compare()`: out-of-bounds read | [YWH-PGM40646-15](https://github.com/FFmpeg/FFmpeg/commit/12321e5eba32bd07f4c313c7e1eeb84ac2af7953) |
+| 2025-12 | FFmpeg | **High** | Heap overflow in `vf_find_rect.c` via `downscale()`: off-by-one heap buffer over-read | [YWH-PGM40646-17](https://github.com/FFmpeg/FFmpeg/commit/f99df7dbb3043f0b0b1d5de6ce33971645331313) |
+| 2025-12 | FFmpeg | Low | Integer overflow in `scale_eval.c:144` via `ff_scale_adjust_dimensions()`: division by 0 | [YWH-PGM40646-14](https://github.com/FFmpeg/FFmpeg/commit/5bbc8f828e85a4a2ded42f7d46b2ce8e2657433d) |
 
 Upstream credits these reports by name in its release notes and advisory credit records: `@AnubhavDash` is credited on 19 klever-go security advisories across [v1.7.21](https://github.com/klever-io/klever-go/releases/tag/v1.7.21) and [v1.7.22](https://github.com/klever-io/klever-go/releases/tag/v1.7.22).
 
