@@ -2,7 +2,7 @@
 
 ![disclosures](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/AnubhavDash/AnubhavDash/main/.github/badge.json)
 
-AI & ML student. Security research on L1 consensus clients and multimedia attack surface.
+AI & ML student doing AI-driven security research. I run autonomous auditing pipelines. Focus: L1 consensus clients, VM/sandbox internals, and multimedia codecs.
 
 **Portfolio & research:** [Anubhav Dash](https://anubhavdash.github.io/Helm-of-Darkness/)
 
@@ -31,9 +31,9 @@ Every entry is publicly verifiable: each links to a merged fix or a published ad
 | 2026-09 | klever-go | **High** | `MBufferSetByteSlice` int32 overflow bypasses bounds check: VM panic burns all caller gas | [GHSA-wjrx-39g9-j97q](https://github.com/klever-io/klever-go/security/advisories/GHSA-wjrx-39g9-j97q) |
 | 2026-09 | klever-go | Moderate | Nil current-block-header dereference in `GetAvailableClaim` crashes node via API | [GHSA-g797-9c85-644m](https://github.com/klever-io/klever-go/security/advisories/GHSA-g797-9c85-644m) |
 | 2026-09 | klever-go | **High** | Missing read deadline in `directStreamHandler` pins one goroutine per peer stream: DoS | [GHSA-v8j2-98j2-rqv2](https://github.com/klever-io/klever-go/security/advisories/GHSA-v8j2-98j2-rqv2) |
-| 2025-12 | FFmpeg | **High** | Heap overflow in `vf_find_rect.c` via `compare()`: out-of-bounds read | [YWH-PGM40646-15](https://github.com/FFmpeg/FFmpeg/commit/12321e5eba32bd07f4c313c7e1eeb84ac2af7953) |
-| 2025-12 | FFmpeg | **High** | Heap overflow in `vf_find_rect.c` via `downscale()`: off-by-one heap buffer over-read | [YWH-PGM40646-17](https://github.com/FFmpeg/FFmpeg/commit/f99df7dbb3043f0b0b1d5de6ce33971645331313) |
-| 2025-12 | FFmpeg | Low | Integer overflow in `scale_eval.c:144` via `ff_scale_adjust_dimensions()`: division by 0 | [YWH-PGM40646-14](https://github.com/FFmpeg/FFmpeg/commit/5bbc8f828e85a4a2ded42f7d46b2ce8e2657433d) |
+| 2025-12 | FFmpeg | **High** | Heap overflow in `vf_find_rect.c` via `compare()`: out-of-bounds read | [writeup](https://gist.github.com/AnubhavDash/e7316260e1265d5605f3f3af358dbbcd), [YWH-PGM40646-15](https://github.com/FFmpeg/FFmpeg/commit/12321e5eba32bd07f4c313c7e1eeb84ac2af7953) |
+| 2025-12 | FFmpeg | **High** | Heap overflow in `vf_find_rect.c` via `downscale()`: off-by-one heap buffer over-read | [writeup](https://gist.github.com/AnubhavDash/a4074c991d59f38f1e1d13a5c1300d6c), [YWH-PGM40646-17](https://github.com/FFmpeg/FFmpeg/commit/f99df7dbb3043f0b0b1d5de6ce33971645331313) |
+| 2025-12 | FFmpeg | Low | Integer overflow in `scale_eval.c:144` via `ff_scale_adjust_dimensions()`: division by 0 | [writeup](https://gist.github.com/AnubhavDash/4ff49ace90894730926818a5839791e7), [YWH-PGM40646-14](https://github.com/FFmpeg/FFmpeg/commit/5bbc8f828e85a4a2ded42f7d46b2ce8e2657433d) |
 
 Upstream credits these reports by name in its release notes and advisory credit records: `@AnubhavDash` is credited on 19 klever-go security advisories across [v1.7.21](https://github.com/klever-io/klever-go/releases/tag/v1.7.21) and [v1.7.22](https://github.com/klever-io/klever-go/releases/tag/v1.7.22).
 
@@ -44,8 +44,12 @@ Additional findings remain under private disclosure or embargo and are added her
 
 ### Research areas
 
-- **L1 consensus & P2P (Go)**: consensus/epoch logic, validator penalties, direct-stream P2P, heartbeat/peer-state, API safety
-- **VM & sandbox safety**: managed-buffer gas metering, bigint/managed-vector bounds, integer overflows, gas accounting order
-- **Memory corruption (C/C++)**: FFmpeg heap overflows, integer overflows, OOB reads/writes in multimedia codecs
+- **L1 consensus & P2P (Go)**: consensus/epoch logic, validator penalties, direct-stream P2P, heartbeat/peer-state, API safety (klever-go)
+- **VM & sandbox safety**: managed-buffer gas metering, bigint/managed-vector bounds, gas accounting order (klever-go)
+- **Memory & integer safety (C/C++)**: heap overflows, OOB reads/writes, integer and division bugs in multimedia filters (FFmpeg)
+
+### Profiles
+
+- YesWeHack: [An0n99X](https://yeswehack.com/hunters/An0n99X)
 
 ---
